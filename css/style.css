@@ -844,7 +844,8 @@ span {
     transition: transform 0.5s ease;
 }
 
-.portfolio-box:hover .portfolio-layer {
+.portfolio-box:hover .portfolio-layer,
+.portfolio-box:focus-within .portfolio-layer {
     transform: translateY(0);
 }
 
@@ -883,6 +884,32 @@ span {
     font-size: 1rem;
     border-radius: 1rem;
     font-weight: 600;
+}
+
+.project-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    margin-top: 1rem;
+    padding: 0.7rem 1.4rem;
+    border: 0.2rem solid var(--bg-color);
+    border-radius: 2rem;
+    color: var(--bg-color);
+    font-size: 1.2rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: var(--transition);
+}
+
+.project-link:hover,
+.project-link:focus-visible {
+    background: var(--bg-color);
+    color: var(--main-color);
+    box-shadow: 0 0 15px rgba(0, 238, 255, 0.4);
+}
+
+.project-link i {
+    font-size: 1.6rem;
 }
 
 /* ===== GITHUB ACTIVITY SECTION ===== */
